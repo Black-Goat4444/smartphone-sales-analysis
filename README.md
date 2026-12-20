@@ -4,7 +4,7 @@ Smartphone Sales Analysis
 A data analytics project focused on evaluating customer purchasing trends and storage capacity preferences for a retail smartphone store to improve monthly inventory planning.
 
 ## Demo Link
-GitHub Repository: https://github.com/sophanky9-design/smartphone-sales-analysis
+GitHub Repository: https://github.com/KY-SOPHAN/smartphone-sales-analysis
 
 Project Demo: Not available yet.
 
@@ -92,6 +92,6 @@ The dataset collection, data cleaning, analysis, and visualization will be compl
 
 Created by: KY SOPHAN
 
-GitHub: https://github.com/sophanky9-design
+GitHub: https://github.com/KY-SOPHAN
 
 Project: Smartphone Sales Analysis
