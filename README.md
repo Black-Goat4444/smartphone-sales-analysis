@@ -1,5 +1,4 @@
-## Project Title
-#Smartphone Sales Analysis
+## Smartphone Sales Analysis
 A data analytics project focused on evaluating customer purchasing trends and storage capacity preferences for a retail smartphone store to improve monthly inventory planning.
 
 ## Demo Link
