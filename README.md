@@ -1,71 +1,92 @@
-# 📱 Smartphone Sales & Inventory Optimization Analysis
-A data analytics project focused on evaluating customer purchasing trends and storage capacity preferences for a retail smartphone store to improve monthly inventory planning.
+# Smartphone Sales Analysis
 
----
+## Demo Link
+GitHub Repository: https://github.com/sophanky9-design/smartphone-sales-analysis
 
-## 🔗 Demo Link
-* **GitHub Repository:** [https://github.com](https://github.com/sophanky9-design/smartphone-sales-analysis)
-* **Presentation Slides / Dashboard:** *Available upon request (or upload your `.xlsx` / `.pptx` file directly to this repository)*
+## Table of Contents
+1. Business Understanding
+2. Data Understanding
+3. Screenshots of Visualizations/Results
+4. Technologies
+5. Setup
+6. Approach
+7. Status
+8. Credits
 
----
+## Business Understanding
 
-## 📑 Table of Contents
-* [Business Understanding](#business-understanding)
-* [Data Understanding](#data-understanding)
-* [Screenshots of Visualizations/Results](#screenshots-of-visualizationsresults)
-* [Technologies](#technologies)
-* [Setup](#setup)
-* [Approach](#approach)
-* [Status](#status)
-* [Credits](#credits)
+The purpose of this project is to analyze smartphone sales data over the past six months to identify which smartphone models and storage sizes customers purchase the most.
 
----
+The main objectives are:
+- Identify the best-selling smartphone models.
+- Determine the most popular storage sizes (128GB, 256GB, and 512GB).
+- Understand customer purchasing preferences.
+- Help the store owner make better inventory and importing decisions.
 
-## 💼 Business Understanding
-Retail smartphone stores often face challenges balancing stock levels—risking overstocking less popular variants while running out of high-demand models. 
+## Data Understanding
 
-**Core Business Question:**
-> *"Which smartphone model and storage capacity (128GB, 256GB, or 512GB) do customers buy the most?"*
+The dataset will contain smartphone sales receipt information collected from the store's sales system over the past six months.
 
-Answering this question enables store management to make data-driven purchasing decisions, reduce holding costs, and maximize monthly revenue.
+The main data fields include:
+- Sale Date
+- Smartphone Model
+- Storage Size
+- Quantity Sold
+- Unit Price
+- Total Amount
 
----
+The data will be investigated to identify missing values, duplicate records, incomplete information, and incorrect smartphone model names.
 
-## 📊 Data Understanding
-The analysis uses **6 months of historical Point of Sale (POS) transaction records** extracted from the store's sales system. 
+## Screenshots of Visualizations/Results
 
-**Key Dataset Attributes:**
-* `Transaction_ID`: Unique receipt identifier
-* `Date`: Date of purchase
-* `Brand & Model`: Smartphone manufacturer and specific model name
-* `Storage_Capacity`: Device memory size (`128GB`, `256GB`, `512GB`)
-* `Quantity`: Number of units sold per transaction
-* `Order_Status`: Transaction state (`Completed` vs. `Returned`)
+The project will include the following visualizations:
 
----
+1. Bar Chart – Smartphone sales by model.
+2. Pie Chart – Smartphone sales by storage size.
+3. Sales Summary – Total quantity sold for each smartphone model.
 
-## 📈 Screenshots of Visualizations/Results
-*(Tip: Drag and drop your Excel chart image here when editing this file on GitHub to display it automatically!)*
+Screenshots of the final charts and analysis results will be added after completing the analysis.
 
-### Key Findings:
-| Storage Capacity | Share of Total Sales | Inventory Recommendation |
-| :--- | :---: | :--- |
-| **256GB** | **60%** | **Increase Order Volume** (Primary driver of sales) |
-| **128GB** | **25%** | **Reduce Order Volume** (Moderate demand) |
-| **512GB** | **15%** | **Maintain Minimal Stock** (Niche high-end buyers) |
+## Technologies
 
-* **Actionable Insight:** Because **256GB models account for 60%** of total unit sales, the store should allocate the majority of next month's import budget toward 256GB variants.
+The following tools will be used:
+- Microsoft Excel – Data cleaning and analysis.
+- Microsoft Excel Pivot Table – Summarizing sales data.
+- Microsoft Excel Charts – Data visualization.
+- GitHub – Project documentation and sharing.
 
----
+## Setup
 
-## 🛠️ Technologies
-* **Microsoft Excel:** Data cleaning, standardization, Pivot Tables, and visual chart generation.
-* **GitHub:** Project documentation, version control, and portfolio hosting.
+To use this project:
 
----
+1. Download or clone this GitHub repository.
+2. Open Microsoft Excel.
+3. Import the smartphone sales dataset.
+4. Clean and prepare the sales data.
+5. Use Pivot Tables to summarize sales.
+6. Create charts to visualize the results.
 
-## ⚙️ Setup
-To explore or replicate this project locally:
-1. Clone this repository or download the project files as a ZIP:
-   ```bash
-   git clone https://github.com
+## Approach
+
+This project follows six steps of the Data Analysis Process:
+
+1. Asking the Question: Identify which smartphone model and storage size customers buy the most.
+2. Getting the Data: Collect six months of smartphone sales receipt data.
+3. Investigating the Data: Check for missing months, incomplete information, and duplicate records.
+4. Preparing the Data (Cleaning): Remove returned items from net sales calculations and standardize smartphone model names.
+5. Analyzing the Data: Use Excel to calculate and compare smartphone sales by model and storage size.
+6. Presenting the Results: Create charts and report findings to help the store owner decide which smartphones to import next month.
+
+## Status
+
+Project is in progress.
+
+The dataset collection, data cleaning, analysis, and visualization will be completed as the project develops.
+
+## Credits
+
+Created by: KY SOPHAN
+
+GitHub: https://github.com/sophanky9-design
+
+Project: Smartphone Sales Analysis
