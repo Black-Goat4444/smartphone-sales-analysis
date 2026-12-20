@@ -4,7 +4,7 @@ A data analytics project focused on evaluating customer purchasing trends and st
 ---
 
 ## 🔗 Demo Link
-* **GitHub Repository:** [https://github.com]([https://github.com](https://github.com/sophanky9-design/smartphone-sales-analysis))
+* **GitHub Repository:** [https://github.com](https://github.com/sophanky9-design/smartphone-sales-analysis)
 * **Presentation Slides / Dashboard:** *Available upon request (or upload your `.xlsx` / `.pptx` file directly to this repository)*
 
 ---
