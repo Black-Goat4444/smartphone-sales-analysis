@@ -3,8 +3,8 @@ A data analytics project focused on evaluating customer purchasing trends and st
 
 ## Demo Link
 GitHub Repository: https://github.com/sophanky9-design/smartphone-sales-analysis
+Project Demo: Not available yet.
 
-GitHub Repository: https://github.com/sophanky9-design/smartphone-sales-analysis
 ## Table of Contents
 1. Business Understanding
 2. Data Understanding
