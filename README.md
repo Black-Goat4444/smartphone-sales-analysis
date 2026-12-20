@@ -1,15 +1,10 @@
 # 📱 Smartphone Sales & Inventory Optimization Analysis
-
-![Status](https://shields.io)
-![Tools](https://shields.io)
-![Methodology](https://shields.io)
-
 A data analytics project focused on evaluating customer purchasing trends and storage capacity preferences for a retail smartphone store to improve monthly inventory planning.
 
 ---
 
 ## 🔗 Demo Link
-* **GitHub Repository:** [https://github.com](https://github.com)
+* **GitHub Repository:** [https://github.com]([https://github.com](https://github.com/sophanky9-design/smartphone-sales-analysis))
 * **Presentation Slides / Dashboard:** *Available upon request (or upload your `.xlsx` / `.pptx` file directly to this repository)*
 
 ---
